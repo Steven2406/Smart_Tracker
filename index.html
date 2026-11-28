@@ -476,7 +476,7 @@ h2{font-size:var(--fs-18)}h3{font-size:var(--fs-16)}h4{font-size:var(--fs-14)}p{
 .header-audio,.header-data,.theme-toggle{width:36px;height:36px;min-height:0;padding:0;border-radius:50%;font-size:var(--fs-14);display:grid;place-items:center}
 @media(max-width:520px){.level .rank,.level .dot{display:none}.level{padding:0 11px}}
 
-.nav{position:fixed;z-index:60;left:0;right:0;bottom:calc(10px + env(safe-area-inset-bottom));width:calc(100% - 20px);max-width:560px;margin:0 auto;display:grid;grid-template-columns:repeat(6,1fr);gap:2px;padding:5px;background:var(--surface);border:1px solid var(--line);border-radius:22px;box-shadow:0 8px 28px rgba(0,0,0,.14)}
+.nav{position:fixed;z-index:60;left:0;right:0;bottom:calc(10px + env(safe-area-inset-bottom));width:calc(100% - 20px);max-width:560px;margin:0 auto;display:grid;grid-template-columns:repeat(5,1fr);gap:2px;padding:5px;background:var(--surface);border:1px solid var(--line);border-radius:22px;box-shadow:0 8px 28px rgba(0,0,0,.14)}
 .nav button{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;min-width:0;min-height:52px;padding:6px 0;border:0;border-radius:17px;background:none;color:var(--muted);font-size:var(--fs-11);font-weight:650}
 .nav .ic{font-size:var(--fs-18);line-height:1;filter:grayscale(1);opacity:.65;transition:transform .2s,opacity .2s}
 .nav button.active{background:var(--soft);color:var(--accent)}
@@ -2160,6 +2160,33 @@ html[data-calm="1"] #mhqFx,html[data-calm="1"] #mhqFx i{display:none!important;a
 .v99-msg{margin:8px 0;padding:8px 10px;border-radius:10px;border:1px solid var(--danger);font-size:var(--fs-13)}
 .v99-submit{width:100%;min-height:52px;margin-top:12px;font-weight:800;border-radius:14px;position:sticky;bottom:0}
 @media(max-width:379px){#v98CalmBar{flex-wrap:wrap}#v98CalmBar button{flex:1 1 calc(50% - 6px)}}
+/* v10.0.0: 5-tab nav, Missions drawer, Starter mode */
+.nav button>span:last-child{font-size:var(--fs-11);white-space:nowrap}
+.hq-goalrow{display:flex;align-items:center;gap:12px}
+.hq-goalrow .hq-c{flex:none;min-width:84px}
+.hq-gt{display:flex;flex-direction:column;gap:2px;min-width:0;overflow-wrap:anywhere}
+.hq-gt b{font-size:var(--fs-15,16px)}.hq-gt small{color:var(--muted);font-size:var(--fs-12)}
+.v10-missions{margin:0 0 10px;border:1.5px solid var(--line);border-radius:16px;background:var(--surface);overflow:hidden}
+.v10-missions>summary{list-style:none;display:flex;align-items:center;gap:8px;flex-wrap:wrap;min-height:52px;padding:8px 14px;cursor:pointer;font-size:var(--fs-14)}
+.v10-missions>summary::-webkit-details-marker{display:none}
+.v10-st{font-weight:800}.v10-sc{flex:1 1 auto;min-width:0;color:var(--muted);font-size:var(--fs-13)}
+.v10-sr{padding:2px 10px;border-radius:99px;background:var(--accent);color:var(--accent-ink);font-weight:800;font-size:var(--fs-12)}
+.v10-car{transition:transform .2s ease}.v10-missions[open] .v10-car{transform:rotate(180deg)}
+.v10-msb{padding:0 8px 8px}.v10-msb>div{margin-top:8px}
+.v10-msb .hq-card{margin:0}
+.hq-rounds{flex-wrap:wrap;row-gap:6px}
+.hq-rounds .hq-c{flex:1 1 56px}
+.hq-rl{flex:1 0 100%;font-size:var(--fs-11);font-weight:800;color:var(--muted);letter-spacing:.06em;text-transform:uppercase}
+.v10-claim{width:100%;min-height:48px;margin-top:8px;font-weight:800;border-radius:14px}
+html[data-calm="1"] #v10MissionsDrawer,html[data-starter="1"] #v10MissionsDrawer,html[data-starter="1"] #trophyShelf{display:none!important}
+html[data-starter="1"] .section-switcher button[data-target-view="campaignView"],html[data-starter="1"] .section-switcher button[data-target-view="bossView"],html[data-starter="1"] .section-switcher button[data-target-view="bodyMapView"],html[data-starter="1"] .section-switcher button[data-target-view="courseMapView"]{display:none}
+#v10UnlockCard{display:none}
+html[data-starter="1"] #v10UnlockCard{display:block;border:1.5px dashed var(--accent)}
+.v10-unlock b{display:block;margin:6px 0 10px;font-size:var(--fs-15,16px);line-height:1.35;overflow-wrap:anywhere}
+.v10-ucount{display:flex;align-items:center;gap:10px;margin-bottom:12px;font-weight:800;font-size:var(--fs-13)}
+.v10-ucount i{flex:1;height:8px;border-radius:99px;background:var(--line);overflow:hidden;display:block}
+.v10-ucount u{display:block;height:100%;background:var(--accent);text-decoration:none}
+.v10-unlock button{width:100%;min-height:46px;border-radius:12px;font-weight:800}
 .sheet .v96-done{position:sticky;bottom:0;display:block;width:100%;min-height:52px;margin:16px 0 0;font-size:var(--fs-15,16px);font-weight:800;border-radius:14px;background:var(--accent);border-color:var(--accent);color:var(--accent-ink);box-shadow:0 -12px 14px -6px var(--surface)}
 .hq-acts{flex:none;display:flex;flex-direction:column;gap:6px;align-items:stretch}
 #hq81 .hq-nx2 .hq-q1{min-height:36px;padding:6px 12px;font-size:var(--fs-13);font-weight:700;white-space:nowrap;background:transparent;color:var(--text);border:1.5px solid var(--accent);box-shadow:none;border-radius:12px}
@@ -2219,7 +2246,7 @@ html[data-calm="1"] #mhqFx,html[data-calm="1"] #mhqFx i{display:none!important;a
 <body>
 <div class="app">
   <header class="top">
-  <button type="button" class="brand" onclick="mhqOpenCourses()" aria-label="Switch course"><span class="brand-mark" aria-hidden="true">⚕</span><span class="brand-text"><b>Medical HQ</b><small><span class="bt-c">GIT campaign</span><span class="bt-v"> · v9.9.0</span></small></span></button>
+  <button type="button" class="brand" onclick="mhqOpenCourses()" aria-label="Switch course"><span class="brand-mark" aria-hidden="true">⚕</span><span class="brand-text"><b>Medical HQ</b><small><span class="bt-c">GIT campaign</span><span class="bt-v"> · v10.0.0</span></small></span></button>
   <div class="top-actions">
     <div class="level" title="Your level"><span>Lv <b id="level">1</b></span><span class="dot">·</span><span class="rank" id="rank">Medical Student</span></div>
     <button class="header-audio" id="audioToggle" type="button" onclick="toggleAudio()" title="Toggle sound effects" aria-label="Toggle sound effects">🔊</button>
@@ -2231,10 +2258,9 @@ html[data-calm="1"] #mhqFx,html[data-calm="1"] #mhqFx i{display:none!important;a
   <nav class="nav" aria-label="Main">
     <button type="button" class="active" data-view="homeView" data-section="home" onclick="showView('homeView',this)"><span class="ic" aria-hidden="true">🏠</span><span>HQ</span></button>
     <button type="button" data-view="curriculumView" data-section="study" onclick="showView('curriculumView',this)"><span class="ic" aria-hidden="true">📚</span><span>Study</span></button>
-    <button type="button" data-view="clinicalView" data-section="testing" onclick="showView('clinicalView',this)"><span class="ic" aria-hidden="true">🧪</span><span>Testing</span></button>
-    <button type="button" data-view="campaignView" data-section="campaign" onclick="showView('campaignView',this)"><span class="ic" aria-hidden="true">🗺️</span><span>Campaign</span></button>
     <button type="button" data-view="studyView" data-section="focus" onclick="showView('studyView',this)"><span class="ic" aria-hidden="true">🎯</span><span>Focus</span></button>
-    <button type="button" data-view="rpgView" data-section="progress" onclick="showView('rpgView',this)"><span class="ic" aria-hidden="true">🏆</span><span>Progress</span></button>
+    <button type="button" data-view="clinicalView" data-section="testing" onclick="showView('clinicalView',this)"><span class="ic" aria-hidden="true">🧪</span><span>Testing</span></button>
+    <button type="button" data-view="rpgView" data-section="progress" aria-label="Profile" onclick="showView('rpgView',this)"><span class="ic" aria-hidden="true">🏆</span><span>Profile</span></button>
   </nav>
   <div id="homeView" class="view active">
   <div id="protectCard"></div>
@@ -3203,7 +3229,7 @@ function mhqRevList(){try{const S=window.mhqStore;return(S&&!S.blocked&&S.regist
 function mhqRevAllOn(){return window.__hqScope==='all'&&mhqRevList().length>=2}
 /* mirrors of externalStatsForLecture / learningProfile / reviewStatus / lecturePriority / lectureStatus that take the course's own saved evidence instead of the live globals */
 function mhqXcExt(ctx,id){
-  const rows=ctx.tests.filter(t=>Number(t.lectureId)===Number(id));
+  const rows=ctx.tests.filter(t=>Number(t.lectureId)===Number(id)||(Array.isArray(t.lectureIds)&&t.lectureIds.includes(Number(id))));
   if(!rows.length)return {sessions:0,average:null,correct:0,questions:0,confidence:null,lastDate:null};
   const questions=rows.reduce((n,t)=>n+safeNumber(t.total,0),0),correct=rows.reduce((n,t)=>n+safeNumber(t.correct,0),0);
   const cv=rows.map(t=>Number(t.confidence)).filter(n=>n>=1&&n<=5);
@@ -3225,7 +3251,7 @@ function mhqXcProfile(ctx,l){
   const totalQuestions=stats.questions+ext.questions+cst.reviewed*CARD_WEIGHT;
   const avg=totalQuestions?Math.round((stats.correct+ext.correct+cst.recalled*CARD_WEIGHT)/totalQuestions*100):null;
   const internalLatest=latestMCQ(l),internalLatestDate=internalLatest?.dateKey||null;
-  const latestExternal=ctx.tests.filter(t=>Number(t.lectureId)===Number(l.id)).sort((a,b)=>String(a.dateKey).localeCompare(String(b.dateKey))).at(-1);
+  const latestExternal=ctx.tests.filter(t=>Number(t.lectureId)===Number(l.id)||(Array.isArray(t.lectureIds)&&t.lectureIds.includes(Number(l.id)))).sort((a,b)=>String(a.dateKey).localeCompare(String(b.dateKey))).at(-1);
   const latestPct=latestExternal?latestExternal.percent:(internalLatest?parseMCQScore(internalLatest.score)?.percent:null);
   const hasEvidence=avg!=null;
   const weightedKnowledge=hasEvidence?Math.round((latestPct==null?avg:latestPct)*0.6+avg*0.4):null;
@@ -4064,9 +4090,9 @@ const VIEW_SECTIONS={
   homeView:"home",
   curriculumView:"study",todayView:"study",weaknessView:"study",reviewView:"study",examsView:"study",practicalView:"study",
   clinicalView:"testing",externalTestsView:"testing",
-  campaignView:"campaign",bossView:"campaign",bodyMapView:"campaign",mistakesView:"testing",calendarView:"progress",
+  campaignView:"progress",bossView:"progress",bodyMapView:"progress",mistakesView:"testing",calendarView:"testing",
   studyView:"focus",
-  rpgView:"progress",achievementsView:"progress",statsView:"progress",dataView:"progress"
+  rpgView:"progress",achievementsView:"progress",statsView:"testing",dataView:"progress"
 };
 function syncTopNav(id){
   const section=VIEW_SECTIONS[id]||"home";
@@ -5626,7 +5652,7 @@ window.mhqMotivationReload=function(){try{if(window.mhqLoadProtect&&window.mhqLo
  observer.observe(document.body,{childList:true,subtree:true});
  // Keep navigation state accurate when inner routes are opened by quick actions.
  const originalShow=window.showView;
- if(typeof originalShow==='function')window.showView=function(id,button){originalShow(id,button);document.querySelectorAll('.nav button').forEach(b=>{const sec=({homeView:'home',curriculumView:'study',todayView:'study',weaknessView:'study',reviewView:'study',examsView:'study',practicalView:'study',clinicalView:'testing',externalTestsView:'testing',campaignView:'campaign',bossView:'campaign',bodyMapView:'campaign',mistakesView:'study',calendarView:'progress',studyView:'focus',rpgView:'progress',achievementsView:'progress',statsView:'progress',dataView:'progress'})[id]||'home';b.classList.toggle('active',b.dataset.section===sec)});};
+ if(typeof originalShow==='function')window.showView=function(id,button){originalShow(id,button);document.querySelectorAll('.nav button').forEach(b=>{const sec=({homeView:'home',curriculumView:'study',todayView:'study',weaknessView:'study',reviewView:'study',examsView:'study',practicalView:'study',clinicalView:'testing',externalTestsView:'testing',campaignView:'progress',bossView:'progress',bodyMapView:'progress',mistakesView:'testing',calendarView:'testing',studyView:'focus',rpgView:'progress',achievementsView:'progress',statsView:'testing',dataView:'progress'})[id]||'home';b.classList.toggle('active',b.dataset.section===sec)});};
 })();
 </script>
 <script>
@@ -8378,15 +8404,14 @@ function buddy(sp,mo,sk,stg,anim){
  /* ---------- new views and navigation ---------- */
  function mkView(id){if($(id))return $(id);var ref=$('rpgView'),v=document.createElement('div');v.id=id;v.className='view';ref.parentNode.insertBefore(v,ref.nextSibling);var br=ref.querySelector(':scope > .mhq-back-row');if(br)v.appendChild(br.cloneNode(true));return v}
  var G={
-  study:[['curriculumView','📚 Curriculum'],['reviewView','🧠 Reviews'],['weaknessView','🎯 Weaknesses'],['examsView','📅 Exams'],['practicalView','🧪 Practical'],['todayView','⚡ Today']],
-  testing:[['clinicalView','🩺 Clinical Cases'],['externalTestsView','🧪 External Tests'],['mistakesView','📓 Mistake Notebook']],
-  campaign:[['campaignView','🗺️ Map'],['bossView','🐉 Bosses'],['bodyMapView','🫀 Body Map'],['courseMapView','🧭 Course Map']],
+  study:[['curriculumView','📚 Curriculum'],['todayView','⚡ Today'],['reviewView','🧠 Reviews'],['weaknessView','🎯 Weaknesses'],['examsView','📅 Exams'],['practicalView','🧪 Practical']],
+  testing:[['clinicalView','🩺 Clinical Cases'],['externalTestsView','🧪 External Tests'],['mistakesView','📓 Mistake Notebook'],['statsView','📊 Stats'],['calendarView','🗓️ Calendar']],
   focus:[['studyView','⏱ Timer'],['insightsView','📈 Insights']],
-  me:[['rpgView','🏆 RPG Profile'],['rewardsView','🏅 Rewards & Achievements'],['statsView','📊 Stats & Calendar'],['dataView','⚙️ Data & System']]};
+  profile:[['rpgView','🏆 Profile'],['campaignView','🗺️ Campaign Map'],['bossView','🐉 Bosses'],['bodyMapView','🫀 Body Map'],['courseMapView','🧭 Course Map'],['rewardsView','🏅 Achievements'],['dataView','⚙️ Data & System']]};
  var REMAP={achievementsView:'rewardsView',calendarView:'statsView'};
  function buildNav(){
   ['courseMapView','insightsView','rewardsView'].forEach(mkView);
-  try{VIEW_SECTIONS.courseMapView='campaign';VIEW_SECTIONS.insightsView='focus';VIEW_SECTIONS.rewardsView='progress';VIEW_SECTIONS.mistakesView='testing'}catch(e){}
+  try{VIEW_SECTIONS.courseMapView='progress';VIEW_SECTIONS.insightsView='focus';VIEW_SECTIONS.rewardsView='progress';VIEW_SECTIONS.mistakesView='testing';VIEW_SECTIONS.statsView='testing';VIEW_SECTIONS.calendarView='testing'}catch(e){}
   document.querySelectorAll('.section-switcher').forEach(function(s){s.remove()});
   Object.keys(G).forEach(function(k){G[k].forEach(function(it){
    var host=$(it[0]);if(!host)return;
@@ -8396,7 +8421,7 @@ function buddy(sp,mo,sk,stg,anim){
   var nb={study:'todayView',testing:'externalTestsView'};
   document.querySelectorAll('.nav button').forEach(function(b){
    var s=b.dataset.section;if(nb[s])b.setAttribute('onclick',"showView('"+nb[s]+"',this)");
-   if(s==='progress'){b.querySelectorAll('span').forEach(function(n){if(n.textContent.trim()==='Progress')n.textContent='Me'});b.setAttribute('aria-label','Me')}});
+   if(s==='progress'){b.querySelectorAll('span').forEach(function(n){if(n.textContent.trim()==='Progress')n.textContent='Profile'});b.setAttribute('aria-label','Profile')}});
   var a=document.querySelector('.view.active');if(a){document.querySelectorAll('.section-switcher button').forEach(function(b){var on=b.dataset.targetView===a.id;b.classList.toggle('active',on);if(on)b.setAttribute('aria-current','page');else b.removeAttribute('aria-current')});try{window.mhqRevealActivePill&&window.mhqRevealActivePill(null)}catch(e){}}}
  var sv=window.showView;
  if(typeof sv==='function')window.showView=function(id,btn){if(REMAP[id])id=REMAP[id];var r=sv.call(this,id,btn);try{syncTopNav(id)}catch(e){}try{window.renderV81&&window.renderV81()}catch(e){}return r};
@@ -8431,7 +8456,7 @@ function buddy(sp,mo,sk,stg,anim){
  /* ---------- home ---------- */
  function ensureHQ(){
   var hv=$('homeView');if(!hv)return null;var h=$('hq81');
-  if(!h){h=document.createElement('div');h.id='hq81';h.innerHTML='<div id="hqTop"></div><div id="hqNext"></div><div id="hqExam"></div><div id="hqToday"></div><div id="hqQuests"></div><div id="hqSeason"></div>';
+  if(!h){h=document.createElement('div');h.id='hq81';h.innerHTML='<div id="hqTop"></div><div id="hqNext"></div><div id="hqExam"></div><div id="hqToday"></div><details id="v10MissionsDrawer" class="v10-missions"><summary id="v10MsSum"></summary><div class="v10-msb"><div id="hqRounds"></div><div id="hqQuests"></div><div id="hqSeason"></div></div></details>';
    var anchor=hv.querySelector('#paceNote');hv.insertBefore(h,anchor?anchor.nextSibling:hv.firstChild)}
   return h}
  function rg(p,n,col,txt){var f=n?Math.min(1,p/n):0,d=Math.round(f*100);return'<svg viewBox="0 0 44 44" class="hq-rg" aria-hidden="true"><circle cx="22" cy="22" r="17" fill="none" stroke="var(--line)" stroke-width="6"/>'+(d>0?'<circle cx="22" cy="22" r="17" fill="none" stroke="'+col+'" stroke-width="6" stroke-linecap="round" pathLength="100" stroke-dasharray="'+d+' '+(100-d)+'" transform="rotate(-90 22 22)"/>':'')+'<text x="22" y="26" text-anchor="middle" style="font-size:var(--fs-11);font-weight:700;fill:var(--text)">'+(txt||(f>=1?'✓':p+'/'+n))+'</text></svg>'}
@@ -8514,13 +8539,29 @@ function buddy(sp,mo,sk,stg,anim){
   if(h.dataset.h!==html){h.innerHTML=html;h.dataset.h=html}}
  function paintToday(){
   var h=$('hqToday');if(!h)return;
-  var it=window.__mhqRounds||[],goal=(typeof XP2!=='undefined'&&XP2.goalSteps)||3,sh=function(t){t=String(t).replace(/^(Complete|Finish a|Log an|Do a|Solve a|Test yourself on)\s*/i,'');return t.length>13?t.slice(0,12)+'…':t};
+  var goal=(typeof XP2!=='undefined'&&XP2.goalSteps)||3,g=Math.min(todaySteps,goal);
+  var html='<div class="hq-card hq-row hq-goalrow"><button type="button" class="hq-c" onclick="startMission()">'+rg(g,goal,'var(--accent)')+'<span>Daily goal</span></button><span class="hq-gt"><b>'+g+'/'+goal+' steps today</b><small>'+(g>=goal?'Goal reached. Everything else is a bonus.':'Finish '+goal+' study steps to hit your goal')+'</small></span></div>';
+  if(h.dataset.h!==html){h.innerHTML=html;h.dataset.h=html}
+  paintRounds();}
+ /* v10.0.0: Daily Rounds now live in the Missions drawer (#hqRounds) with Weekly Quests and the Season strip */
+ function roundsReady(){try{var rs=window.mhqRoundsStore&&window.mhqRoundsStore.get().rounds,it=window.__mhqRounds||[];return !!(rs&&!rs.claimed&&rs.date===todayKey&&it.length&&it.every(function(i){return i.p>=i.n}))}catch(e){return false}}
+ function paintRounds(){
+  var h=$('hqRounds');if(!h)return;
+  var it=window.__mhqRounds||[],sh=function(t){t=String(t).replace(/^(Complete|Finish a|Log an|Do a|Solve a|Test yourself on)\s*/i,'');return t.length>13?t.slice(0,12)+'…':t};
   var sl=function(t){t=String(t);return/flash|card/i.test(t)?'Cards':/focus/i.test(t)?'Focus':/mcq|question/i.test(t)?'MCQs':/step/i.test(t)?'Steps':/lecture|clear/i.test(t)?'Lecture':/review/i.test(t)?'Review':sh(t)};
-  var cells='<button type="button" class="hq-c" onclick="startMission()">'+rg(Math.min(todaySteps,goal),goal,'var(--accent)')+'<span>Daily goal</span></button>'+it.map(function(i){return'<button type="button" class="hq-c" onclick="'+i.go+'">'+rg(i.p,i.n,i.p>=i.n?'var(--good)':'var(--v-prog)')+'<span>'+esc(sl(i.t))+'</span></button>'}).join('');
-  var done=it.filter(function(i){return i.p>=i.n}).length;
-  cells+='<button type="button" class="hq-c" onclick="showView(\'todayView\')"><span class="hq-chest'+(it.length&&done===it.length?' on':'')+'">🎁</span><span>'+done+'/'+it.length+'</span></button>';
-  var html='<div class="hq-card hq-row">'+cells+'</div>';
+  var cells=it.map(function(i){return'<button type="button" class="hq-c" onclick="'+i.go+'">'+rg(i.p,i.n,i.p>=i.n?'var(--good)':'var(--v-prog)')+'<span>'+esc(sl(i.t))+'</span></button>'}).join('');
+  var done=it.filter(function(i){return i.p>=i.n}).length,rdy=roundsReady();
+  cells+='<button type="button" class="hq-c" onclick="'+(rdy?'mhqClaimRounds()':'showView(\'todayView\')')+'"><span class="hq-chest'+(it.length&&done===it.length?' on':'')+'">🎁</span><span>'+done+'/'+it.length+'</span></button>';
+  var html='<div class="hq-card hq-row hq-rounds"><span class="hq-rl">Daily Rounds</span>'+cells+'</div>'+(rdy?'<button type="button" class="primary v10-claim" onclick="mhqClaimRounds()">🎁 CLAIM CHEST</button>':'');
   if(h.dataset.h!==html){h.innerHTML=html;h.dataset.h=html}}
+ function paintMissions(){
+  var s=$('v10MsSum');if(!s)return;
+  var it=window.__mhqRounds||[],rd=it.filter(function(i){return i.p>=i.n}).length,rn=it.length||3,W=window.__mhqWeekly,t=0;
+  try{t=window.mhqSeasonInfo?window.mhqSeasonInfo().tier:0}catch(e){}
+  var rdy=roundsReady(),txt='Rounds '+rd+'/'+rn+' · Quests '+(W?W.done:0)+'/3 · Tier '+t;
+  var html='<span class="v10-st">🎯 Missions</span><span class="v10-sc">'+txt+'</span>'+(rdy?'<span class="v10-sr" role="img" aria-label="Chest ready to claim">🎁 Ready</span>':'')+'<span class="v10-car" aria-hidden="true">▾</span>';
+  if(s.dataset.h!==html){s.innerHTML=html;s.dataset.h=html}
+  s.setAttribute('aria-label','Missions: '+txt+(rdy?', chest ready to claim':''))}
  function paintQuests(){
   var h=$('hqQuests');if(!h)return;var W=window.__mhqWeekly;
   var html=W?'<button type="button" class="hq-card hq-qs" onclick="showView(\'rewardsView\')"><span class="hq-qh"><b>Weekly quests</b><small>'+W.done+'/3 · '+W.left+'d left</small></span>'+W.q.map(function(q){var p=Math.round(Math.min(1,q.p/q.n)*100),tt={steps:q.n+' study steps',clear:q.n+' lecture'+(q.n===1?'':'s'),focus:'Focus '+q.n+' min',mcq:q.n+' MCQ sets',flash:q.n+' flashcard sets'}[q.k]||q.t;return'<span class="hq-q'+(q.d?' d':'')+'"><span class="hq-qt">'+esc(tt)+'</span><span class="hq-qb"><i style="width:'+p+'%"></i></span><small>'+(q.d?'✓':q.p+'/'+q.n)+'</small></span>'}).join('')+'</button>':'';
@@ -8536,7 +8577,7 @@ function buddy(sp,mo,sk,stg,anim){
  window.renderHQ=function(){
   if(!data.length)return;
   try{buildOnce()}catch(e){}
-  try{ensureHQ();paintTop();paintSeason();paintScope();paintExam();paintToday();paintQuests();paintNext()}catch(e){}};
+  try{ensureHQ();paintTop();paintSeason();paintScope();paintExam();paintToday();paintQuests();paintNext();paintMissions()}catch(e){}};
  /* ---------- season sheet ---------- */
  var sov=null;
  function closeSheet(){if(sov){sov.remove();sov=null}}
@@ -9222,6 +9263,46 @@ function buddy(sp,mo,sk,stg,anim){
   return '<div class="label" style="margin-top:16px">TEST LESSONS</div><div id="v97CramTests">'+rows.slice().reverse().map(function(t){var n=externalTestLectureIds(t).length;return '<div class="v97-les" data-tid="'+esc(t.id)+'"><div class="v97-note">• '+esc(String(t.note).trim())+'<span class="v97-tag">'+esc(t.source||'Test')+' · '+t.percent+'%'+(n>1?' · '+n+' lectures':'')+'</span></div></div>'}).join('')+'</div>'};
 })();
 </script>
+<script id="mhq-v100-nav-starter">
+(function(){
+ /* v10.0.0: Starter mode (progressive disclosure derived from existing study state; the manual override is sessionStorage only) + the Calendar pill under Testing. It reads and writes no persistent storage of its own. */
+ var UK='mhqUnlockAllV1';
+ function $(i){return document.getElementById(i)}
+ function ss(){try{return sessionStorage.getItem(UK)}catch(e){return null}}
+ function steps(){return data.reduce(function(n,l){return n+(l.steps||[]).filter(Boolean).length},0)}
+ function evid(){return data.reduce(function(n,l){return n+(l.mcqs||[]).length},0)+externalTests.length}
+ function isStarter(){try{return !!(data.length&&steps()<3&&evid()===0&&!(COURSE&&COURSE.isDemo)&&ss()!=='1')}catch(e){return false}}
+ var was=null;
+ function ensureCard(){
+  var v=$('rpgView');if(!v||$('v10UnlockCard'))return;
+  var c=document.createElement('div');c.id='v10UnlockCard';c.className='section card v10-unlock';c.setAttribute('role','status');
+  var t=v.querySelector(':scope > .section-switcher')||v.querySelector(':scope > .mhq-back-row');
+  if(t)t.parentNode.insertBefore(c,t.nextSibling);else v.insertBefore(c,v.firstChild)}
+ function paintCard(){
+  ensureCard();var c=$('v10UnlockCard');if(!c)return;
+  var n=Math.min(steps(),3),h='<div class="label">🔒 GETTING STARTED</div><b>Complete 3 study steps or log 1 MCQ to unlock Missions, Campaign Map, Bosses &amp; Body Map</b><div class="v10-ucount" aria-live="polite"><span>'+n+'/3 steps</span><i aria-hidden="true"><u style="width:'+Math.round(n/3*100)+'%"></u></i></div><button type="button" onclick="mhqV10UnlockAll()">Unlock all now</button>';
+  if(c.dataset.h!==h){c.innerHTML=h;c.dataset.h=h}}
+ function check(){
+  var on=isStarter(),R=document.documentElement;
+  if(on)R.dataset.starter='1';else delete R.dataset.starter;
+  if(was===true&&!on){try{toast('🎉 Unlocked Missions, Campaign Map, Bosses & Body Map!')}catch(e){}try{playSfx('achievement',.6)}catch(e){}}
+  was=on;try{paintCard()}catch(e){}}
+ window.mhqV10Starter=function(){return{on:document.documentElement.dataset.starter==='1',steps:steps(),evidence:evid()}};
+ window.mhqV10UnlockAll=function(){try{sessionStorage.setItem(UK,'1')}catch(e){}check();try{renderHQ()}catch(e){}};
+ var r0=window.render;if(typeof r0==='function')window.render=function(){var r=r0.apply(this,arguments);try{check()}catch(e){}return r};
+ /* ---------- Calendar pill (Testing bar): the calendar card lives inside Stats, so the pill opens Stats and scrolls to it ---------- */
+ var calFlag=false,sv=window.showView;
+ function calCard(){var g=$('clGrid');return g&&g.closest('.section.card')}
+ function paintCal(){var a=document.querySelector('.view.active');if(!a||a.id!=='statsView')return;
+  a.querySelectorAll(':scope > .section-switcher button').forEach(function(b){var t=b.dataset.targetView;if(t==='calendarView'){b.classList.toggle('active',calFlag);if(calFlag)b.setAttribute('aria-current','page');else b.removeAttribute('aria-current')}if(t==='statsView'){b.classList.toggle('active',!calFlag);if(!calFlag)b.setAttribute('aria-current','page');else b.removeAttribute('aria-current')}})}
+ if(typeof sv==='function')window.showView=function(id,btn){
+  calFlag=(id==='calendarView');
+  var r=sv.call(this,id,btn);
+  try{paintCal();if(calFlag){[60,250,600].forEach(function(ms){setTimeout(function(){if(calFlag)try{paintCal()}catch(e){}},ms)});var c=calCard();if(c){c.style.scrollMarginTop='132px';setTimeout(function(){c.scrollIntoView({block:'start',behavior:'smooth'})},80)}}}catch(e){}
+  return r};
+ check();
+})();
+</script>
 <script id="mhq-fade">
 (function(){
  var SEL='.section-switcher,.filters,.subj-strip,#statusSeg';
@@ -9717,7 +9798,7 @@ function buddy(sp,mo,sk,stg,anim){
  }
  function paintHome(){
   try{var p=P(),host=$('prHome');
-   if(!host){var n=$('hqSeason')||$('hqNext');if(!n||!n.parentNode)return;host=document.createElement('div');host.id='prHome';n.parentNode.insertBefore(host,n)}
+   if(!host){var n=$('v10MissionsDrawer')||$('hqSeason')||$('hqNext');if(!n||!n.parentNode)return;host=document.createElement('div');host.id='prHome';n.parentNode.insertBefore(host,n)}
    if(!p.sections.length){host.innerHTML='';host.dataset.h='';return}
    var T=totals(),ne=nextExam(null),pct=T.t?Math.round(T.d/T.t*100):0;
    var html='<button type="button" class="pr-home" onclick="showView(\'practicalView\')"><div class="r"><b>'+ic('flask')+' Practical</b><span class="u">'+(ne?esc(ne.name)+' · '+fmtLeft(ne):'')+'</span></div><div class="pr-bar"><i style="width:'+pct+'%"></i></div><div class="pr-m">'+T.d+' of '+T.t+' items'+(T.pt?' · pages '+T.pc+'/'+T.pt:'')+'</div></button>';
